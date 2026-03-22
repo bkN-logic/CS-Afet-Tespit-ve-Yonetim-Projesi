@@ -1,0 +1,21 @@
+{
+  "alert_id": "123e4567-e89b-12d3-a456-426614174000",
+  "timestamp": "2026-03-15T08:30:00Z",
+  "source": {
+    "type": "UAV",
+    "device_id": "drone_alpha_01"
+  },
+  "location": {
+    "latitude": 39.92077,
+    "longitude": 32.85411
+  },
+  "detection": {
+    "anomaly_type": "blocked_road",
+    "confidence_score": 0.94,
+    "severity": "high"
+  },
+  "routing": {
+    "requires_reroute": true,
+    "notes": "Enkaz nedeniyle yol kapalı, alternatif OSM rotası hesaplanmalı."
+  }
+}

@@ -1,0 +1,1 @@
+# CS-Afet-Tespit-ve-Yonetim-Projesi
